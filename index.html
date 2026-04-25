@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="YGRIK.STUDIO — полный цикл digital-продвижения. SMM, Reels, дизайн, стратегия, продакшн. Воронеж.">
+<title>YGRIK.STUDIO — Портфолио 2024–2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0D0D0D;
+  --card: #161616;
+  --card2: #1A1A1A;
+  --lime: #A8DF2E;
+  --white: #FFFFFF;
+  --gray: #666666;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Manrope', -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: var(--sans);
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── LOGO HEADER ─── */
+.site-header {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 24px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  mix-blend-mode: normal;
+}
+.logo {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.logo:hover { color: var(--lime); }
+
+.nav-contact {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--gray);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.nav-contact:hover { color: var(--lime); }
+
+/* ─── SECTION BASE ─── */
+section {
+  min-height: 100vh;
+  padding: 100px 48px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.section-full {
+  max-width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+}
+.section-full > * {
+  padding-left: 48px;
+  padding-right: 48px;
+}
+
+/* ─── SLIDE LABEL ─── */
+.slide-label {
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 60px;
+}
+
+/* ─── REVEAL ANIMATION ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+.reveal-delay-5 { transition-delay: 0.5s; }
+
+/* ─── SLIDE 1: COVER ─── */
+#cover {
+  min-height: 100vh;
+  padding-top: 0;
+  justify-content: flex-end;
+  padding-bottom: 100px;
+  overflow: hidden;
+  max-width: 100%;
+  padding-left: 48px;
+  padding-right: 48px;
+}
+.cover-bg-ys {
+  position: absolute;
+  top: 50%;
+  right: -2%;
+  transform: translateY(-50%);
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(300px, 40vw, 600px);
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.05em;
+}
+.cover-content { position: relative; z-index: 1; }
+.cover-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(64px, 10vw, 140px);
+  line-height: 0.92;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+.cover-divider {
+  width: 80px;
+  height: 3px;
+  background: var(--lime);
+  margin-bottom: 28px;
+}
+.cover-sub {
+  font-family: var(--serif);
+  font-size: clamp(24px, 3vw, 42px);
+  font-weight: 700;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+.cover-services {
+  font-size: 13px;
+  color: var(--gray);
+  letter-spacing: 0.08em;
+  margin-bottom: 60px;
+}
+.cover-year {
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--lime);
+  font-weight: 600;
+}
+
+/* ─── SLIDE 2: PROBLEM ─── */
+.problem-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(42px, 6vw, 96px);
+  line-height: 1.0;
+  margin-bottom: 64px;
+}
+.problem-title span { color: var(--gray); }
+.pain-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+.pain-card {
+  background: var(--card2);
+  padding: 36px 32px;
+  position: relative;
+}
+.pain-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--lime);
+}
+.pain-icon {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 24px;
+  color: var(--lime);
+}
+.pain-card p {
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--white);
+}
+
+/* ─── SLIDE 3: SERVICES ─── */
+.services-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(36px, 5vw, 80px);
+  line-height: 1.0;
+  margin-bottom: 56px;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2px;
+  margin-bottom: 48px;
+}
+.service-block {
+  background: var(--card);
+  padding: 28px 24px;
+  border-left: 2px solid transparent;
+  transition: border-color 0.3s, background 0.3s;
+}
+.service-block:hover {
+  border-color: var(--lime);
+  background: var(--card2);
+}
+.service-num {
+  font-size: 11px;
+  color: var(--lime);
+  letter-spacing: 0.15em;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.service-role {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.service-desc {
+  font-size: 13px;
+  color: var(--gray);
+  line-height: 1.5;
+}
+.services-tagline {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(18px, 2vw, 26px);
+  color: var(--lime);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.services-tagline::before {
+  content: '';
+  width: 4px;
+  height: 32px;
+  background: var(--lime);
+  flex-shrink: 0;
+}
+
+/* ─── SLIDE 4: NUMBERS ─── */
+.numbers-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(36px, 5vw, 72px);
+  margin-bottom: 56px;
+}
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2px;
+  margin-bottom: 24px;
+}
+.metric-card {
+  background: var(--card);
+  padding: 48px 40px;
+  position: relative;
+  overflow: hidden;
+  border-left: 3px solid var(--lime);
+}
+.metric-value {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(48px, 6vw, 96px);
+  line-height: 1;
+  margin-bottom: 12px;
+  letter-spacing: -0.02em;
+}
+.metric-value.lime { color: var(--lime); }
+.metric-label {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+  font-weight: 500;
+}
+.metrics-note {
+  font-size: 12px;
+  color: var(--gray);
+  text-align: right;
+  letter-spacing: 0.1em;
+}
+
+/* ─── CASE SLIDE BASE ─── */
+.case-tag {
+  display: inline-block;
+  border: 1px solid var(--lime);
+  color: var(--lime);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.case-period {
+  font-size: 13px;
+  color: var(--gray);
+  margin-bottom: 32px;
+  letter-spacing: 0.05em;
+}
+.case-name {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(48px, 8vw, 120px);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+  margin-bottom: 40px;
+}
+.case-metrics {
+  display: grid;
+  gap: 2px;
+  margin-bottom: 24px;
+}
+.case-metrics.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.case-metrics.cols-5 { grid-template-columns: repeat(5, 1fr); }
+.case-metrics.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.case-metric {
+  background: var(--card2);
+  padding: 28px 24px;
+  border-top: 2px solid var(--lime);
+}
+.case-metric .value {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(24px, 3.5vw, 52px);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.case-metric .value.lime { color: var(--lime); }
+.case-metric .key {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+.case-note {
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.6;
+  max-width: 640px;
+}
+.case-accent {
+  color: var(--lime);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(14px, 1.5vw, 18px);
+}
+
+/* ─── AVS FLAGSHIP ─── */
+#avs .case-name { font-size: clamp(72px, 11vw, 160px); }
+.flagship-accent {
+  display: inline-block;
+  background: transparent;
+  border: 2px solid var(--lime);
+  color: var(--lime);
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(14px, 1.5vw, 20px);
+  padding: 12px 24px;
+  margin-top: 24px;
+}
+
+/* ─── REALTOR TIMELINE ─── */
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin: 40px 0;
+}
+.tl-step {
+  background: var(--card);
+  padding: 32px 28px;
+  position: relative;
+}
+.tl-num {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--lime);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+.tl-title {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.tl-text {
+  font-size: 14px;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+/* ─── WHY US ─── */
+.why-title {
+  font-family: var(--serif);
+  font-weight: 900;
+  font-size: clamp(36px, 6vw, 84px);
+  line-height: 1.0;
+  margin-bottom: 16px;
+}
+.why-sub {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(16px, 2vw, 26px);
+  color: var(--lime);
+  margin-bottom: 56px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.why-sub::before {
+  content: '';
+  width: 4px;
+  height: 32px;
+  background: var(--lime);
+  flex-shrink: 0;
+}
+.why-blocks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-bottom: 40px;
+}
+.why-block {
+  padding: 32px 28px;
+  background: var(--card);
+}
+.why-block-title {
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--lime);
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+.why-block p {
+  font-size: 15px;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.65;
+}
+.why-closing {
+  background: var(--card2);
+  padding: 32px 36px;
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.7;
+}
+.why-closing span { color: var(--lime); font-weight: 500; }
+
+/* ─── CTA ─── */
+#cta {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 48px;
+  max-width: 100%;
+}
+.cta-label {
+  font-size: 12px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 32px;
+}
+.cta-title {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: clamp(24px, 3vw, 42px);
+  margin-bottom: 48px;
+}
+.cta-handle {
+  display: inline-block;
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(36px, 6vw, 88px);
+  color: var(--lime);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  margin-bottom: 16px;
+  position: relative;
+  transition: opacity 0.3s;
+}
+.cta-handle::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0; right: 0;
+  height: 3px;
+  background: var(--lime);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.cta-handle:hover::after { transform: scaleX(1); }
+.cta-tg-label {
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 64px;
+}
+.cta-divider {
+  width: 1px;
+  height: 48px;
+  background: var(--gray);
+  margin: 0 auto 48px;
+  opacity: 0.3;
+}
+.cta-footer-logo {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+.cta-footer-city {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+/* ─── SCROLL PROGRESS ─── */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: var(--lime);
+  width: 0%;
+  z-index: 200;
+  transition: width 0.1s linear;
+}
+
+/* ─── SECTION DIVIDER ─── */
+.s-divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255,255,255,0.06);
+}
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  section { padding: 80px 24px 60px; }
+  .site-header { padding: 20px 24px; }
+  .pain-cards,
+  .services-grid,
+  .metrics-grid,
+  .case-metrics.cols-4,
+  .case-metrics.cols-5,
+  .case-metrics.cols-3,
+  .timeline,
+  .why-blocks { grid-template-columns: repeat(2, 1fr); }
+  #cover { padding-left: 24px; padding-right: 24px; }
+  #cta { padding-left: 24px; padding-right: 24px; }
+}
+@media (max-width: 600px) {
+  .pain-cards,
+  .services-grid,
+  .case-metrics.cols-4,
+  .case-metrics.cols-5,
+  .case-metrics.cols-3,
+  .timeline,
+  .why-blocks { grid-template-columns: 1fr; }
+  .metrics-grid { grid-template-columns: 1fr; }
+  .cover-bg-ys { display: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="site-header">
+  <a href="#cover" class="logo">YGRIK.STUDIO</a>
+  <a href="https://t.me/primeygrikstudio" class="nav-contact" target="_blank" rel="noopener">Telegram</a>
+</header>
+
+<!-- ══ 1. ОБЛОЖКА ══ -->
+<section id="cover">
+  <div class="cover-bg-ys">YS</div>
+  <div class="cover-content">
+    <div class="reveal">
+      <div class="cover-title">YGRIK.<br>STUDIO</div>
+    </div>
+    <div class="cover-divider reveal reveal-delay-1"></div>
+    <div class="cover-sub reveal reveal-delay-2">Полный цикл digital-продвижения</div>
+    <div class="cover-services reveal reveal-delay-3">SMM · Reels · Дизайн · Стратегия · Продакшн</div>
+    <div class="cover-year reveal reveal-delay-4">ПОРТФОЛИО 2024–2026</div>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 2. ПРОБЛЕМА ══ -->
+<section id="problem">
+  <div class="problem-title reveal">
+    Контент выходит.<br>
+    <span>Клиентов нет.</span>
+  </div>
+  <div class="pain-cards">
+    <div class="pain-card reveal reveal-delay-1">
+      <svg class="pain-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="18" cy="18" r="14"/>
+        <circle cx="18" cy="18" r="5"/>
+        <path d="M18 4v5M18 27v5M4 18h5M27 18h5"/>
+      </svg>
+      <p>Публикуете, но алгоритм не замечает</p>
+    </div>
+    <div class="pain-card reveal reveal-delay-2">
+      <svg class="pain-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
+        <rect x="4" y="6" width="28" height="20" rx="2"/>
+        <path d="M12 30h12M18 26v4"/>
+        <path d="M10 14l4 4 4-4 4 4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <p>SMM без стратегии — это просто картинки</p>
+    </div>
+    <div class="pain-card reveal reveal-delay-3">
+      <svg class="pain-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="18" cy="12" r="6"/>
+        <path d="M6 30c0-6.627 5.373-12 12-12s12 5.373 12 12"/>
+      </svg>
+      <p>Один человек не закрывает весь цикл</p>
+    </div>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 3. УСЛУГИ ══ -->
+<section id="services">
+  <div class="services-title reveal">Один подрядчик<br>вместо пяти</div>
+  <div class="services-grid">
+    <div class="service-block reveal reveal-delay-1">
+      <div class="service-num">01</div>
+      <div class="service-role">Стратег</div>
+      <div class="service-desc">анализ, позиционирование, план</div>
+    </div>
+    <div class="service-block reveal reveal-delay-2">
+      <div class="service-num">02</div>
+      <div class="service-role">SMM</div>
+      <div class="service-desc">контент, тексты, публикации, аналитика</div>
+    </div>
+    <div class="service-block reveal reveal-delay-3">
+      <div class="service-num">03</div>
+      <div class="service-role">Дизайнер</div>
+      <div class="service-desc">визуальный стиль, шаблоны, обложки</div>
+    </div>
+    <div class="service-block reveal reveal-delay-4">
+      <div class="service-num">04</div>
+      <div class="service-role">Монтажёр</div>
+      <div class="service-desc">Reels, обработка, темп, цвет</div>
+    </div>
+    <div class="service-block reveal reveal-delay-5">
+      <div class="service-num">05</div>
+      <div class="service-role">Продюсер</div>
+      <div class="service-desc">съёмки, свет, сценарий, кадр</div>
+    </div>
+  </div>
+  <div class="services-tagline reveal">Всё это — одна команда. Одна цена.</div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 4. ЦИФРЫ ══ -->
+<section id="numbers">
+  <div class="numbers-title reveal">Результаты в цифрах</div>
+  <div class="metrics-grid">
+    <div class="metric-card reveal reveal-delay-1">
+      <div class="metric-value" data-count="4793306">4 793 306</div>
+      <div class="metric-label">Суммарный охват</div>
+    </div>
+    <div class="metric-card reveal reveal-delay-2">
+      <div class="metric-value" data-count="1217191">1 217 191</div>
+      <div class="metric-label">Суммарная вовлечённость</div>
+    </div>
+    <div class="metric-card reveal reveal-delay-3">
+      <div class="metric-value" data-count="32626">32 626</div>
+      <div class="metric-label">Новых подписчиков</div>
+    </div>
+    <div class="metric-card reveal reveal-delay-4">
+      <div class="metric-value lime">27–34%</div>
+      <div class="metric-label">Средний ER по проектам</div>
+    </div>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 5. КЕЙС: АТЕЛЬЕ ПЛИТКИ ══ -->
+<section id="atelye">
+  <div class="reveal"><span class="case-tag">Розничный магазин / SMM</span></div>
+  <div class="case-name reveal">АТЕЛЬЕ<br>ПЛИТКИ</div>
+  <div class="case-metrics cols-4">
+    <div class="case-metric reveal reveal-delay-1">
+      <div class="value">693 809</div>
+      <div class="key">Охват</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-2">
+      <div class="value">50 697</div>
+      <div class="key">Вовлечённость</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-3">
+      <div class="value lime">7,40%</div>
+      <div class="key">ER</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-4">
+      <div class="value">+864</div>
+      <div class="key">Подписчиков</div>
+    </div>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 6. КЕЙС: ALEFSTUDIO ══ -->
+<section id="alef">
+  <div class="reveal"><span class="case-tag">Сервисный центр оргтехники / SMM + Reels</span></div>
+  <div class="case-name reveal">ALEF<br>STUDIO</div>
+  <div class="case-metrics cols-4">
+    <div class="case-metric reveal reveal-delay-1">
+      <div class="value">1 334 998</div>
+      <div class="key">Охват</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-2">
+      <div class="value">394 594</div>
+      <div class="key">Вовлечённость</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-3">
+      <div class="value lime">29,56%</div>
+      <div class="key">ER</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-4">
+      <div class="value">+5 178</div>
+      <div class="key">Подписчиков</div>
+    </div>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 7. КЕЙС: AVS (FLAGSHIP) ══ -->
+<section id="avs">
+  <div class="reveal"><span class="case-tag">E-commerce, автотовары / SMM + Reels</span></div>
+  <div class="case-name reveal">AVS</div>
+  <div class="case-metrics cols-4">
+    <div class="case-metric reveal reveal-delay-1">
+      <div class="value">2 578 143</div>
+      <div class="key">Охват</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-2">
+      <div class="value">698 934</div>
+      <div class="key">Вовлечённость</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-3">
+      <div class="value lime">27,11%</div>
+      <div class="key">ER</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-4">
+      <div class="value">+24 423</div>
+      <div class="key">Подписчиков</div>
+    </div>
+  </div>
+  <div class="flagship-accent reveal">Крупнейший проект портфолио</div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 8. КЕЙС: РЕСТОРАН JUST ══ -->
+<section id="just">
+  <div class="reveal"><span class="case-tag">HoReCa / SMM</span></div>
+  <div class="case-name reveal">РЕСТОРАН<br>JUST</div>
+  <div class="case-metrics cols-4">
+    <div class="case-metric reveal reveal-delay-1">
+      <div class="value">94 178</div>
+      <div class="key">Охват</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-2">
+      <div class="value">32 378</div>
+      <div class="key">Вовлечённость</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-3">
+      <div class="value lime">34,38%</div>
+      <div class="key">ER</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-4">
+      <div class="value">+2 111</div>
+      <div class="key">Подписчиков</div>
+    </div>
+  </div>
+  <div class="case-note reveal" style="margin-top:16px">
+    <span class="case-accent">Разница говорит сама за себя.</span>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 9. КЕЙС: РИЕЛТОР ══ -->
+<section id="realtor">
+  <div class="reveal"><span class="case-tag">Личный бренд / Продакшн + Стратегия</span></div>
+  <div class="case-name reveal" style="font-size: clamp(42px,6vw,90px);margin-bottom:32px">ЧАСТНЫЙ<br>РИЕЛТОР</div>
+  <div class="timeline">
+    <div class="tl-step reveal reveal-delay-1">
+      <div class="tl-num">01</div>
+      <div class="tl-title">Ребрендинг</div>
+      <div class="tl-text">Переработали всё: картинка, монтаж, свет, цвет, подача, позиционирование, текст</div>
+    </div>
+    <div class="tl-step reveal reveal-delay-2">
+      <div class="tl-num">02</div>
+      <div class="tl-title">Результат через 4 месяца</div>
+      <div class="tl-text">Стабильные заявки из Instagram</div>
+    </div>
+    <div class="tl-step reveal reveal-delay-3">
+      <div class="tl-num">03</div>
+      <div class="tl-title">Неожиданный эффект</div>
+      <div class="tl-text">Телеканал «Пятница» заметил продакшн — пригласил на проект «Свадьба вслепую»</div>
+    </div>
+  </div>
+  <div class="services-tagline reveal">Качество съёмки заметили федеральные медиа</div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 10. КЕЙС: МЕДИНТЕГРО ══ -->
+<section id="medintegro">
+  <div class="reveal"><span class="case-tag">Медицина / SMM</span></div>
+  <div class="case-name reveal">МЕД<br>ИНТЕГРО</div>
+  <div class="case-metrics cols-4">
+    <div class="case-metric reveal reveal-delay-1">
+      <div class="value">94 178</div>
+      <div class="key">Охват</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-2">
+      <div class="value">40 588</div>
+      <div class="key">Вовлечённость</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-3">
+      <div class="value lime">34,38%</div>
+      <div class="key">ER</div>
+    </div>
+    <div class="case-metric reveal reveal-delay-4">
+      <div class="value">+50</div>
+      <div class="key">Подписчиков</div>
+    </div>
+  </div>
+  <div class="case-note reveal" style="margin-top:16px">
+    Медицинская ниша — жёсткие ограничения, высокий барьер доверия.<br>
+    <span class="case-accent">34% ER в этих условиях — показатель качества контента.</span>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 11. ПОЧЕМУ МЫ ══ -->
+<section id="why">
+  <div class="why-title reveal">Я не продаю контент.</div>
+  <div class="why-sub reveal">Я продаю систему, которая уже давала результат.</div>
+  <div class="why-blocks">
+    <div class="why-block reveal reveal-delay-1">
+      <div class="why-block-title">Измеримо</div>
+      <p>Охваты до 2,5 млн, ER 27–34%, рост до 24 423 подписчиков — это не обещания, а зафиксированные результаты.</p>
+    </div>
+    <div class="why-block reveal reveal-delay-2">
+      <div class="why-block-title">Полный цикл</div>
+      <p>Стратегия, производство, публикация, аналитика. Весь путь от идеи до отчёта в одних руках.</p>
+    </div>
+    <div class="why-block reveal reveal-delay-3">
+      <div class="why-block-title">Одна точка</div>
+      <p>Не нужно собирать команду из пяти фрилансеров и сводить их результат. Мы — единый механизм.</p>
+    </div>
+  </div>
+  <div class="why-closing reveal">
+    Если разбирать по ролям — вам пришлось бы отдельно искать стратега, SMM, дизайнера, монтажёра и продюсера. <span>Мы закрываем это целиком.</span>
+  </div>
+</section>
+
+<div class="s-divider"></div>
+
+<!-- ══ 12. CTA ══ -->
+<section id="cta">
+  <div class="cta-label reveal">Следующий шаг</div>
+  <div class="cta-title reveal">Посмотрите работы в деталях</div>
+  <a href="https://t.me/primeygrikstudio" class="cta-handle reveal" target="_blank" rel="noopener">@primeygrikstudio</a>
+  <div class="cta-tg-label reveal">Telegram-канал с портфолио</div>
+  <a href="tel:+79009544578" style="font-size:18px;color:var(--gray);text-decoration:none;letter-spacing:0.05em;transition:color 0.3s;" onmouseover="this.style.color='var(--lime)'" onmouseout="this.style.color='var(--gray)'">+7 900 954-45-78</a>
+  <div class="cta-divider reveal"></div>
+  <div class="cta-footer-logo reveal">YGRIK.STUDIO</div>
+  <div class="cta-footer-city reveal">Воронеж · Russia</div>
+</section>
+
+<script>
+// ─── SCROLL PROGRESS ───
+const progressBar = document.getElementById('progressBar');
+window.addEventListener('scroll', () => {
+  const scrollTop = document.documentElement.scrollTop;
+  const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+  progressBar.style.width = (scrollTop / scrollHeight * 100) + '%';
+}, { passive: true });
+
+// ─── INTERSECTION OBSERVER ───
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+reveals.forEach(el => observer.observe(el));
+
+// ─── COVER: immediate reveal ───
+document.querySelectorAll('#cover .reveal').forEach(el => {
+  el.classList.add('visible');
+});
+
+// ─── SMOOTH CURSOR PARALLAX ON COVER ───
+const coverBg = document.querySelector('.cover-bg-ys');
+if (coverBg) {
+  document.addEventListener('mousemove', (e) => {
+    const x = (e.clientX / window.innerWidth - 0.5) * 20;
+    const y = (e.clientY / window.innerHeight - 0.5) * 20;
+    coverBg.style.transform = `translateY(calc(-50% + ${y}px)) translateX(${x}px)`;
+  }, { passive: true });
+}
+</script>
+</body>
+</html>
